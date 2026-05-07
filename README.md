@@ -6,5 +6,5 @@ Para que o mesmo funcione será necessário abilitar as macros na guia desenvolv
 
 Caso a guia desenvolvedor não esteja aparecendo será necessário  abilitar na opções do excel.
 
-Futuramente pretendo melhora-lo quando eu dispor da nova verção do excel. 
+Futuramente pretendo melhorá-lo quando eu dispor da nova versão do excel. 
 
